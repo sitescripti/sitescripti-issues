@@ -1,6 +1,6 @@
 # SiteScripti — Geri Bildirim
 
-Bu repo, [sitescripti.com](https://sitescripti.com) için hata bildirimi ve araç önerisi göndermek amacıyla kullanılır.
+Bu repo, [www.sitescripti.com](https://www.sitescripti.com) için hata bildirimi ve araç önerisi göndermek amacıyla kullanılır.
 
 ## Nasıl bildirim yapılır?
 
